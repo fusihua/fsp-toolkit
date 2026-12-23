@@ -1,0 +1,7 @@
+# Preserve exact release bytes, including those of validated source modules.
+*.py -text
+*.toml text eol=lf
+*.cff text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+LICENSE text eol=lf

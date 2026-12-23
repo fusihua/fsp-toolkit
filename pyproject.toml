@@ -1,0 +1,34 @@
+[build-system]
+requires = []
+build-backend = "build_package"
+backend-path = ["."]
+
+[project]
+name = "fsp-toolkit"
+version = "2.2.0"
+description = "Paired functional spectra with gauge-equivariant support and metric regularization"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {file = "LICENSE"}
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+
+authors = [{name = "Sihua Fu"}]
+keywords = ["llm", "interpretability", "model-editing", "low-rank-compression", "gauge-invariance", "swiglu"]
+classifiers = [
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+
+[project.optional-dependencies]
+hf = ["torch>=2.1", "transformers>=4.40"]
+
+[project.urls]
+Homepage = "https://github.com/fusihua/fsp-toolkit"
+Repository = "https://github.com/fusihua/fsp-toolkit"
+Issues = "https://github.com/fusihua/fsp-toolkit/issues"

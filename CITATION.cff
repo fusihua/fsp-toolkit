@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the version of FSP Toolkit used in your experiments."
+title: "FSP Toolkit"
+type: software
+authors:
+  - family-names: Fu
+    given-names: Sihua
+    affiliation: Shandong Xiehe University
+version: "2.2.0"
+license: MIT
+repository-code: "https://github.com/fusihua/fsp-toolkit"
+abstract: "Paired sensitivity analysis, directed edits, batch edits, gauge diagnostics and rank-constrained compression for dense feed-forward projections."
